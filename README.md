@@ -1,3 +1,4 @@
+
 # 🎵 감성 일기 BGM 무드 판독기 (AI Mood DJ)
 
 ## 1. 프로젝트 개요
@@ -6,7 +7,7 @@
 
 ## 📸 실행 화면
 ![실행 화면](./demo.png)
-
+<img width="1842" height="812" alt="demo" src="https://github.com/user-attachments/assets/b765f2e7-ec9c-40c8-bd43-0e71cc55d7c4" />
 ## 3. 사용한 패키지 및 버전
 - Python 3.10+
 - `transformers==4.45.0`
