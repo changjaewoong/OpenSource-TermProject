@@ -25,7 +25,7 @@
 └── README.md           # 프로젝트 설명서
 
 
-## 2. 📸 실행 화면
+## 📸 실행 화면
 ![실행 화면](./demo.png)
 <img width="1842" height="812" alt="demo" src="https://github.com/user-attachments/assets/b765f2e7-ec9c-40c8-bd43-0e71cc55d7c4" />
 ## 3. 사용한 패키지 및 버전
